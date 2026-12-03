@@ -1,0 +1,6 @@
+{
+  "name": "SysPulse",
+  "description": "Device environment diagnostics, update readiness check, and software update center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

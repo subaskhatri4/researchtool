@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SysPulse</string>
+    <string name="nav_check">Environment</string>
+    <string name="nav_updates">Updates</string>
+    <string name="nav_specs">History &amp; Specs</string>
+    <string name="run_check">Run Environment Check</string>
+    <string name="recheck">Re-scan Environment</string>
+    <string name="scanning_label">Scanning Device Environment…</string>
+    <string name="share_report">Share Diagnostic Report</string>
+    <string name="check_system_update">Check OS Update</string>
+    <string name="open_play_updates">Open Play Updates</string>
+    <string name="open_play_store">Check Store</string>
+    <string name="open_app_info">App Info</string>
+    <string name="clear_history">Clear History</string>
+</resources>
